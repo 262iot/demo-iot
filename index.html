@@ -1,0 +1,1530 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://262iot.github.io/demo-iot/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Demo IoT - Electivo I Conectividad de las Cosas</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#silabo-electivo-i-conectividad-de-las-cosas" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="." title="Demo IoT - Electivo I Conectividad de las Cosas" class="md-header__button md-logo" aria-label="Demo IoT - Electivo I Conectividad de las Cosas" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Demo IoT - Electivo I Conectividad de las Cosas
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Inicio
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="Demo IoT - Electivo I Conectividad de las Cosas" class="md-nav__button md-logo" aria-label="Demo IoT - Electivo I Conectividad de las Cosas" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Demo IoT - Electivo I Conectividad de las Cosas
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="." class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#i-informacion-general-de-asignatura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        I. Información General de Asignatura
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ii-sumilla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        II. Sumilla
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#iii-competencia-del-perfil-de-egreso-en-relacion-a-la-asignatura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        III. Competencia del Perfil de Egreso en Relación a la Asignatura
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#iv-resultado-de-aprendizaje-de-la-asignatura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IV. Resultado de Aprendizaje de la Asignatura
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v-unidades-de-aprendizaje" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        V. Unidades de Aprendizaje
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unidad-1-fundamentos-de-internet-de-las-cosas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unidad 1: Fundamentos de Internet de las Cosas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Unidad 1: Fundamentos de Internet de las Cosas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sesiones-de-aprendizaje" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sesiones de aprendizaje
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unidad-2-tecnologias-y-servicios-en-internet-de-las-cosas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unidad 2: Tecnologías y Servicios en Internet de las Cosas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Unidad 2: Tecnologías y Servicios en Internet de las Cosas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sesiones-de-aprendizaje_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sesiones de aprendizaje
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unidad-3-aplicaciones-y-seguridad-en-internet-de-las-cosas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unidad 3: Aplicaciones y Seguridad en Internet de las Cosas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Unidad 3: Aplicaciones y Seguridad en Internet de las Cosas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sesiones-de-aprendizaje_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sesiones de aprendizaje
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vi-estrategias-metodologicas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VI. Estrategias Metodológicas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vii-recursos-medios-y-materiales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VII. Recursos, Medios y Materiales
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#viii-evaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VIII. Evaluación
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="VIII. Evaluación">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#componentes-de-evaluacion-y-ponderacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Componentes de Evaluación y Ponderación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#programacion-de-evaluaciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Programación de evaluaciones
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ix-referencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IX. Referencias
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="IX. Referencias">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#basica-fuentes-primarias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Básica (Fuentes primarias)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#libros" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Libros
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#enlaces-de-internet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enlaces de internet
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sílabos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Sílabos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="silabo_iot_2026_1.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sílabo Electivo I (IoT) 2026-1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="silabo_iot_2026_2.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sílabo Electivo I (IoT) 2026-2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#i-informacion-general-de-asignatura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        I. Información General de Asignatura
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ii-sumilla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        II. Sumilla
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#iii-competencia-del-perfil-de-egreso-en-relacion-a-la-asignatura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        III. Competencia del Perfil de Egreso en Relación a la Asignatura
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#iv-resultado-de-aprendizaje-de-la-asignatura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IV. Resultado de Aprendizaje de la Asignatura
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v-unidades-de-aprendizaje" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        V. Unidades de Aprendizaje
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unidad-1-fundamentos-de-internet-de-las-cosas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unidad 1: Fundamentos de Internet de las Cosas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Unidad 1: Fundamentos de Internet de las Cosas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sesiones-de-aprendizaje" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sesiones de aprendizaje
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unidad-2-tecnologias-y-servicios-en-internet-de-las-cosas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unidad 2: Tecnologías y Servicios en Internet de las Cosas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Unidad 2: Tecnologías y Servicios en Internet de las Cosas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sesiones-de-aprendizaje_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sesiones de aprendizaje
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unidad-3-aplicaciones-y-seguridad-en-internet-de-las-cosas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unidad 3: Aplicaciones y Seguridad en Internet de las Cosas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Unidad 3: Aplicaciones y Seguridad en Internet de las Cosas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sesiones-de-aprendizaje_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sesiones de aprendizaje
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vi-estrategias-metodologicas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VI. Estrategias Metodológicas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vii-recursos-medios-y-materiales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VII. Recursos, Medios y Materiales
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#viii-evaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VIII. Evaluación
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="VIII. Evaluación">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#componentes-de-evaluacion-y-ponderacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Componentes de Evaluación y Ponderación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#programacion-de-evaluaciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Programación de evaluaciones
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ix-referencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IX. Referencias
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="IX. Referencias">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#basica-fuentes-primarias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Básica (Fuentes primarias)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#libros" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Libros
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#enlaces-de-internet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enlaces de internet
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<!-- Transcripción fiel generada desde el sílabo oficial de Electivo I - Conectividad de las Cosas -->
+
+<p>Universidad Peruana Unión<br />
+Carret. Central km. 19.5 Ñaña. Telf. 01-6186300 Casilla 3564 Lima 1, Perú</p>
+<h1 id="silabo-electivo-i-conectividad-de-las-cosas">Sílabo: Electivo I - Conectividad de las Cosas</h1>
+<h2 id="i-informacion-general-de-asignatura">I. Información General de Asignatura</h2>
+<table>
+<thead>
+<tr>
+<th>N.</th>
+<th>Campo</th>
+<th>Información</th>
+<th>N.</th>
+<th>Campo</th>
+<th>Información</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>Facultad/EGP</td>
+<td>Facultad de Ingeniería y Arquitectura</td>
+<td>09</td>
+<td>Año de plan de estudio</td>
+<td>2022-1</td>
+</tr>
+<tr>
+<td>02</td>
+<td>Programa de estudio</td>
+<td>EP Ingeniería de Sistemas</td>
+<td>10</td>
+<td>Ciclo de estudio</td>
+<td>9</td>
+</tr>
+<tr>
+<td>03</td>
+<td>Tipo de estudio</td>
+<td>Específico</td>
+<td>11</td>
+<td>Código de asignatura</td>
+<td></td>
+</tr>
+<tr>
+<td>04</td>
+<td>Nombre de asignatura</td>
+<td>Electivo I - Conectividad de las Cosas</td>
+<td>12</td>
+<td>Número de créditos</td>
+<td>3</td>
+</tr>
+<tr>
+<td>05</td>
+<td>Duración</td>
+<td></td>
+<td>13</td>
+<td>Nota mínima probatoria</td>
+<td>13</td>
+</tr>
+<tr>
+<td>06</td>
+<td>Horas de la asignatura</td>
+<td>H. Te. Pract: 0 / H. Prc. Pres: 0 / H. Te. On. Sin: - / H. Te. On. Asin: - / H. Pr. On. Sin: - / H. Pr. On. Asin: -</td>
+<td>14</td>
+<td>Año y semestre académico</td>
+<td>2026-1</td>
+</tr>
+<tr>
+<td>07</td>
+<td>Docente</td>
+<td>Condori Coaquira Angel Rosendo</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>08</td>
+<td>Pre requisito</td>
+<td>Cloud Computing</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="ii-sumilla">II. Sumilla</h2>
+<p>La asignatura es de naturaleza teórico-práctica, pertenece al área de estudios de especialidad y sub área de TI e innovación tecnológica. El propósito es introducir a los estudiantes en el fascinante mundo de la interconexión de dispositivos y sistemas inteligentes. Se abordan los fundamentos teóricos y prácticos de la arquitectura IoT, el diseño y la integración de tecnologías de comunicación, y los desafíos en seguridad y aplicaciones reales. El curso comprende: Fundamentos de IoT, Tecnologías y Protocolos en IoT y Aplicaciones y seguridad en IoT.</p>
+<h2 id="iii-competencia-del-perfil-de-egreso-en-relacion-a-la-asignatura">III. Competencia del Perfil de Egreso en Relación a la Asignatura</h2>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Competencia</th>
+<th>Dimensiones</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Específica</td>
+<td><strong>Diseña, ejecuta proyectos y aplicaciones en Internet de las Cosas</strong></td>
+<td>N. 1.1 Infraestructura de TI</td>
+</tr>
+<tr>
+<td>General</td>
+<td><strong>Aprendizaje autónomo y continuo, Resolución de problemas</strong></td>
+<td>N. 1.1 Pensamiento de orden superior</td>
+</tr>
+</tbody>
+</table>
+<h2 id="iv-resultado-de-aprendizaje-de-la-asignatura">IV. Resultado de Aprendizaje de la Asignatura</h2>
+<table>
+<thead>
+<tr>
+<th>Resultado de aprendizaje</th>
+<th>Producto académico</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diseñar e implementar soluciones IoT utilizando diversos sensores, actuadores y protocolos de comunicación, aplicando estrategias de seguridad en sistemas IoT, garantizando la integridad y confidencialidad de los datos.</td>
+<td><strong>Nombre:</strong> Desarrollo de un proyecto integral de implementación de una solución IoT segura y funcional, que aborde un problema real. Este proyecto incluirá un informe técnico, una presentación demostrativa y la puesta en marcha de un prototipo funcional.</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Descripción:</strong> El proyecto final es un prototipo funcional integrando sensores/actuadores que interactúen con el mundo físico y envíen los datos en tiempo real a servicios en la Cloud con la finalidad de mostrar en dashboards la información y mediante un sistema con IA gestionar dispositivos en forma inteligente.</td>
+</tr>
+</tbody>
+</table>
+<p>El curso tiene el siguiente fundamento bíblico: "Y vio Jehová que la maldad de los hombres era mucha en la tierra, y que todo designio de los pensamientos del corazón de ellos era de continuo solamente el mal", (Génesis 6:5).</p>
+<h2 id="v-unidades-de-aprendizaje">V. Unidades de Aprendizaje</h2>
+<h2 id="unidad-1-fundamentos-de-internet-de-las-cosas">Unidad 1: Fundamentos de Internet de las Cosas</h2>
+<table>
+<thead>
+<tr>
+<th>Resultado de aprendizaje</th>
+<th>Producto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reconoce y analiza los componentes, dispositivos, protocolos y arquitecturas usados en el internet de las cosas.</td>
+<td><strong>Nombre:</strong> Realiza un datalogger basado en sensores de su elección para la obtención de datos y su persistencia en bases de datos.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Criterios de evaluación del producto</th>
+<th>Descripción del producto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Claridad y Precisión:</strong> El informe debe describir de forma clara los conceptos teóricos y estructurales de IoT. <strong>Rigor Técnico:</strong> Uso correcto de terminología, referencias bibliográficas y fundamentación teórica. <strong>Creatividad y Presentación:</strong> Calidad en la redacción, organización del contenido y uso de recursos visuales.</td>
+<td>Preparan un informe analítico del proceso de desarrollo y producto realizado con sus respectivas referencias a las fuentes consultadas.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sesiones-de-aprendizaje">Sesiones de aprendizaje</h3>
+<table>
+<thead>
+<tr>
+<th>N.</th>
+<th>Fecha</th>
+<th>Contenido</th>
+<th style="text-align: right;">HT</th>
+<th style="text-align: right;">HP</th>
+<th>Actividad práctica</th>
+<th>Actividad autónoma</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>15/03/2026 - 21/03/2026</td>
+<td>Presentación del curso y desarrollo de los avances en IoT y la importancia de estos en las aplicaciones en diversos ámbitos.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Introducción a IoT y Contextualización: - Definición de IoT - Evolución histórica - Aplicaciones y tendencias actuales.</td>
+<td>Búsqueda de noticias o artículos actuales sobre implementaciones de IoT en diversos sectores.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>22/03/2026 - 28/03/2026</td>
+<td>Demostración práctica con kits de desarrollo (Arduino, Raspberry Pi, etc.). - Taller en parejas para identificar y clasificar los componentes en un diagrama. - Análisis guiado de ejemplos reales de integración de componentes.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Componentes y Elementos Fundamentales de IoT: - Sensores, actuadores y microcontroladores - Dispositivos de comunicación - Elementos de software (sistemas operativos, middleware y plataformas IoT) - Introducción al edge computing.</td>
+<td>Ejercicios de identificación y clasificación de componentes mediante recursos en línea.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>29/03/2026 - 04/04/2026</td>
+<td>Trabajo en equipos para diseñar la arquitectura de un sistema IoT (por ejemplo, para una ciudad inteligente) mediante diagramas. - Puesta en común y debate sobre ventajas y limitaciones de cada modelo. - Integran sensores/actuadores a placas de desarrollo.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Arquitectura de Referencia en IoT: - Modelos de arquitectura en capas (percepción, red, procesamiento y aplicación).</td>
+<td>Lectura de artículos y análisis crítico de estudios de caso publicados. - Realizan la integración de sensores para un caso de estudio.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>05/04/2026 - 11/04/2026</td>
+<td>Simulación en laboratorio: configuración y prueba de un dispositivo IoT usando protocolos como MQTT o CoAP. - Debate en grupos para elaborar una tabla comparativa de protocolos.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Protocolos y Estándares de Comunicación: - Protocolos de comunicación (MQTT, CoAP, HTTP, etc.) - Estándares internacionales y normativas - Comparativa de características (latencia, consumo, fiabilidad).</td>
+<td>Construyen un prototipo usando sensores, placas de desarrollo y protocolos para un caso de estudio.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>12/04/2026 - 18/04/2026</td>
+<td>Desarrollo de la evaluación.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Evaluación unidad I.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="unidad-2-tecnologias-y-servicios-en-internet-de-las-cosas">Unidad 2: Tecnologías y Servicios en Internet de las Cosas</h2>
+<table>
+<thead>
+<tr>
+<th>Resultado de aprendizaje</th>
+<th>Producto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identifica y aplica las tecnologías y protocolos de comunicación que permiten la interconexión de dispositivos IoT, así como gestionar el flujo de datos en redes heterogéneas.</td>
+<td><strong>Nombre:</strong> Implementación práctica de una red de sensores y dispositivos, utilizando protocolos de comunicación (por ejemplo, MQTT, CoAP, HTTP) en un entorno controlado de laboratorio.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Criterios de evaluación del producto</th>
+<th>Descripción del producto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dominio Técnico:</strong> Correcta implementación y configuración de dispositivos y protocolos. <strong>Documentación y Soporte:</strong> Elaboración de un manual o guía técnica que explique el funcionamiento y la integración de los componentes. <strong>Resolución de Problemas:</strong> Capacidad para detectar y solucionar incidencias durante la puesta en marcha del sistema. <strong>Presentación de Resultados:</strong> Claridad en la exposición y defensa técnica del proyecto.</td>
+<td>Construyen un modelo de IoT usando protocolos de comunicación más adecuados al caso, el cual es visualizado en una aplicación web.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sesiones-de-aprendizaje_1">Sesiones de aprendizaje</h3>
+<table>
+<thead>
+<tr>
+<th>N.</th>
+<th>Fecha</th>
+<th>Contenido</th>
+<th style="text-align: right;">HT</th>
+<th style="text-align: right;">HP</th>
+<th>Actividad práctica</th>
+<th>Actividad autónoma</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>19/04/2026 - 25/04/2026</td>
+<td>Tecnologías Inalámbricas para IoT: - Tecnologías inalámbricas: Wi-Fi, Bluetooth, Zigbee, LoRaWAN, NB-IoT, etc. - Criterios de selección según alcance, consumo y robustez - Casos prácticos de implementación en entornos reales.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Taller práctico: configuración y prueba de dispositivos usando distintas tecnologías inalámbricas. - Realización de experimentos para medir alcance y consumo energético. - Trabajo en equipos para diseñar un escenario de red inalámbrica adecuado a un caso real.</td>
+<td>En grupos implementan el prototipo de IoT con la tecnología adecuada para el caso.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>26/04/2026 - 02/05/2026</td>
+<td>Plataformas y Servicios en la Nube para IoT: - Integración de dispositivos y gestión de datos en la nube - Conceptos de edge computing y su relación con la nube.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Trabajo en grupos para diseñar un esquema de integración entre dispositivos y servicios en la nube, resaltando ventajas y desafíos.</td>
+<td>Investigación y comparación de diferentes plataformas de IoT en la nube mediante lecturas especializadas y white papers.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>03/05/2026 - 09/05/2026</td>
+<td>Seguridad en IoT: - Amenazas y vulnerabilidades en sistemas IoT - Protocolos de seguridad: autenticación, encriptación y gestión de riesgos - Buenas prácticas y normativas en la seguridad de IoT.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Análisis de casos de estudio: Revisión y discusión en grupo de incidentes reales en seguridad IoT.</td>
+<td>Búsqueda de 3 casos en las que se evidenció problemas de seguridad en aplicaciones con IoT.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>10/05/2026 - 16/05/2026</td>
+<td>Gestión y Administración de Dispositivos: - Principios de gestión remota de dispositivos - Herramientas y plataformas para administración (actualización de firmware, monitoreo y configuración) - Desafíos en la escalabilidad y mantenimiento de dispositivos IoT.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Uso de una plataforma de gestión para dispositivos IoT, configurando actualizaciones y monitoreo en tiempo real. - Trabajo en equipo para diseñar un plan de administración para un entorno IoT simulado, identificando procesos y herramientas necesarias.</td>
+<td>Construcción y configuración de una plataforma de gestión de dispositivos IoT.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>17/05/2026 - 23/05/2026</td>
+<td>Evaluación parcial unidad I.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Desarrollo de la evaluación.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="unidad-3-aplicaciones-y-seguridad-en-internet-de-las-cosas">Unidad 3: Aplicaciones y Seguridad en Internet de las Cosas</h2>
+<table>
+<thead>
+<tr>
+<th>Resultado de aprendizaje</th>
+<th>Producto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diseña e implementa soluciones IoT aplicables a contextos reales, considerando aspectos críticos de seguridad, gestión de datos y normativas éticas y legales.</td>
+<td><strong>Nombre:</strong> Desarrollo de una solución IoT orientada a resolver un problema real (por ejemplo, monitoreo ambiental, domótica o salud) que incluya la integración de medidas de seguridad y análisis de datos.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Criterios de evaluación del producto</th>
+<th>Descripción del producto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Innovación y Relevancia:</strong> Pertinencia y originalidad de la solución propuesta en función del problema identificado. <strong>Integración de Seguridad:</strong> Aplicación de estrategias y protocolos de seguridad en la solución IoT. <strong>Calidad Técnica y Funcionalidad:</strong> Funcionamiento correcto del prototipo y coherencia en la integración de todos los componentes. <strong>Informe y Presentación:</strong> Calidad del informe final, claridad en la exposición, y capacidad de argumentación sobre las decisiones de diseño.</td>
+<td>El proyecto es sustentado evidenciando la construcción de una aplicación funcional de Internet de las cosas considerando una arquitectura adecuada al caso de aplicación.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sesiones-de-aprendizaje_2">Sesiones de aprendizaje</h3>
+<table>
+<thead>
+<tr>
+<th>N.</th>
+<th>Fecha</th>
+<th>Contenido</th>
+<th style="text-align: right;">HT</th>
+<th style="text-align: right;">HP</th>
+<th>Actividad práctica</th>
+<th>Actividad autónoma</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>24/05/2026 - 30/05/2026</td>
+<td>Análisis de Datos y fundamentos de Inteligencia Artificial en IoT: Técnicas de análisis de datos aplicadas a IoT - Introducción al uso de algoritmos de inteligencia artificial y machine learning para la interpretación de datos.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Se revisa las principales técnicas de análisis de datos y una revisión a la IA que se integra para el análisis de datos generados con IoT.</td>
+<td>Realiza un dashboard para gestión y análisis de datos.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>31/05/2026 - 06/06/2026</td>
+<td>Machine Learning Aplicado a IoT: Procesamiento y Predicción de Datos, Principales técnicas de machine learning: clasificación, regresión y clustering. - Aplicación de algoritmos para analizar y predecir datos provenientes de sensores IoT.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Taller práctico en laboratorio: implementación de un algoritmo de ML utilizando datos simulados de dispositivos IoT. - Explicación y análisis de resultados en grupo.</td>
+<td>Realizan el análisis de datos de su dataset generado con IoT.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>07/06/2026 - 13/06/2026</td>
+<td>Análisis de Datos en Tiempo Real con IA en IoT: - Conceptos y herramientas para el procesamiento de datos en tiempo real. - Integración de frameworks de análisis en streaming (por ejemplo, Apache Kafka, Spark) con sistemas IoT.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Ejercicio práctico en laboratorio: configuración de un entorno para procesar y analizar datos en tiempo real provenientes de sensores IoT.</td>
+<td>Construyen el procesamiento de los datos en tiempo real.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>14/06/2026 - 20/06/2026</td>
+<td>Visión por Computadora Integrada a IoT: - Fundamentos de la visión por computadora y redes neuronales convolucionales (CNN). - Aplicaciones de la visión artificial en entornos IoT (monitoreo, seguridad, análisis de imágenes).</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Demostración práctica de un sistema de visión por computadora aplicado a un entorno IoT (por ejemplo, monitoreo con cámaras conectadas).</td>
+<td>Realizan el monitoreo o seguimiento de objetos mediante cámaras.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>21/06/2026 - 27/06/2026</td>
+<td>Normativas, Estándares y Aspectos Éticos en IoT, Retos, Innovaciones y Futuro del IoT.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Mesa redonda o debate en clase, facilitado por el docente, para discutir las implicancias éticas y normativas en IoT. - Innovaciones tecnológicas y tendencias emergentes (5G, inteligencia artificial, edge computing). - Impacto social, económico y ambiental del IoT en el futuro.</td>
+<td>Revisan las normativas peruanas involucradas en el desarrollo y despliegue de aplicaciones de IoT y también en IA.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>28/06/2026 - 04/07/2026</td>
+<td>Evaluación parcial unidad III.</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>Sustentan su proyecto final.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="vi-estrategias-metodologicas">VI. Estrategias Metodológicas</h2>
+<table>
+<thead>
+<tr>
+<th>N.</th>
+<th>Estrategias de enseñanza y de aprendizaje que se aplicarán en la asignatura</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.1</td>
+<td><strong>Aprendizaje Basado en Problemas:</strong> Centra el aprendizaje en la resolución de problemas reales, una habilidad esencial en casi todas las profesiones. Estimula el pensamiento crítico y la colaboración, elementos clave en el desarrollo de competencias.</td>
+</tr>
+<tr>
+<td>1.2</td>
+<td><strong>Simulación:</strong> Ofrece experiencias prácticas que son esenciales para la aplicación de teorías en situaciones del mundo real.</td>
+</tr>
+<tr>
+<td>1.3</td>
+<td><strong>Estudios de caso:</strong> Desarrolla el pensamiento crítico y la toma de decisiones al analizar situaciones complejas, preparando a los estudiantes para enfrentar problemas similares en sus futuras carreras profesionales.</td>
+</tr>
+<tr>
+<td>1.4</td>
+<td><strong>Proyectos:</strong> Fomentan habilidades de investigación, gestión del tiempo y trabajo en equipo, todas cruciales en el mundo profesional.</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td><strong>Aprendizaje Experiencial:</strong> Esta estrategia implica aprender a través de la experiencia directa, involucrando a los estudiantes en actividades prácticas o situaciones reales donde aplican los conocimientos adquiridos.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="vii-recursos-medios-y-materiales">VII. Recursos, Medios y Materiales</h2>
+<table>
+<thead>
+<tr>
+<th>N.</th>
+<th>Recursos medios y materiales</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Guías y/o tutoriales</td>
+</tr>
+<tr>
+<td>2</td>
+<td>PC de Escritorio con programas de ofimática</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Laboratorios</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Internet - Wifi</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Proyector y/o TV Smart</td>
+</tr>
+</tbody>
+</table>
+<h2 id="viii-evaluacion">VIII. Evaluación</h2>
+<p>La evaluación de los estudiantes se rige por el Reglamento de Estudios, disponible en: <a href="https://upeu.edu.pe/reglamentos/evaluacion">https://upeu.edu.pe/reglamentos/evaluacion</a>. La estructura evaluativa comprende componentes formativos y/o de procesos, de producto y genéricos, reflejando un enfoque integral.</p>
+<h3 id="componentes-de-evaluacion-y-ponderacion">Componentes de Evaluación y Ponderación</h3>
+<ul>
+<li><strong>Evaluación de Sesiones (ES):</strong> Es el promedio de las evaluaciones aplicadas a los estudiantes para verificar su proceso de aprendizaje durante las sesiones de las Unidades. Su contribución a la nota final es de hasta el 20%.</li>
+<li><strong>Evaluación de Productos (EP):</strong> Es el promedio ponderado de las evaluaciones de los productos entregados en cada unidad. Este componente representa un mínimo del 70% de la nota final.</li>
+<li><strong>Evaluación de Competencias Generales (ECG):</strong> Esta evaluación aporta hasta un 10% al cálculo de la nota final.</li>
+<li><strong>Cálculo de la Nota Final (NF):</strong> Evaluación de Sesiones (ES): Es el promedio de las evaluaciones aplicadas a los estudiantes para verificar su proceso de aprendizaje durante las sesiones de las Unidades. Su contribución a la nota final es de hasta el 20%.</li>
+</ul>
+<p><strong>Escenarios de Evaluación:</strong></p>
+<ul>
+<li><strong>(*) EP Mayor a 12.5:</strong> Si el promedio ponderado de la evaluación de los productos es superior a 12.5, la nota final se calcula utilizando la fórmula general de promedio ponderado.</li>
+<li><strong>(**) EP Menor a 12.5:</strong> Si el promedio ponderado de la evaluación de los productos es inferior a 12.5, la nota final corresponde directamente al promedio ponderado de las evaluaciones de productos.</li>
+<li><strong>(***) EP Menor a 12.5:</strong> Si el promedio ponderado de la evaluación de los productos es inferior a 12.5, la nota final corresponde directamente al promedio ponderado de las evaluaciones de productos.</li>
+</ul>
+<h3 id="programacion-de-evaluaciones">Programación de evaluaciones</h3>
+<table>
+<thead>
+<tr>
+<th>Fecha</th>
+<th>Descripción</th>
+<th style="text-align: right;">Pesos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30/04/2026</td>
+<td>Unidad 1: Realiza un datalogger basado en sensores de su elección para la obtención de datos y su persistencia en bases de datos.</td>
+<td style="text-align: right;">25%</td>
+</tr>
+<tr>
+<td>21/05/2026</td>
+<td>Unidad 2: Implementación de una red de sensores y dispositivos con visualización en plataforma web o móvil.</td>
+<td style="text-align: right;">25%</td>
+</tr>
+<tr>
+<td>02/07/2026</td>
+<td>Unidad 3: Aplicación funcional de Internet de las cosas con su respectiva arquitectura, integrado a Inteligencia artificial para el análisis de datos.</td>
+<td style="text-align: right;">30%</td>
+</tr>
+<tr>
+<td>02/07/2026</td>
+<td>Participación y exposición en las jornadas de investigación con un tema relacionado al curso.</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>02/07/2026</td>
+<td>Aspecto formativo: Asistencia puntual a clases, participación en actividades de la EP.</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>100%</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="ix-referencias">IX. Referencias</h2>
+<h3 id="basica-fuentes-primarias">Básica (Fuentes primarias)</h3>
+<ul>
+<li>Mamani, A. (2019). <em>Desarrollo de un sistema domótico controlado mediante dispositivos móviles para la vigilancia remota de viviendas familiares</em>. Tesis de pregrado, Universidad Peruana Unión, Lima.</li>
+<li>Ccamerccoa, V. (2019). <em>Implementación de un sistema automatizado para gestionar la seguridad de accesos en viviendas juliaqueñas mediante aplicativo móvil e internet de las cosas</em>. Tesis de pregrado, Universidad Peruana Unión, Lima.</li>
+</ul>
+<h3 id="libros">Libros</h3>
+<ul>
+<li>Chaudhary, A., y Chadha, R. (2025). <em>Integration of Cloud Computing and IoT</em>. CRC Press.</li>
+<li>Pizarro, J. (2023). <em>Internet de las cosas IoT con ESP. Manual práctico</em>. Paraninfo.</li>
+<li>Stamatios, P. (2024). <em>IoT, AI, and ICT for Educational Applications</em>. Springer.</li>
+<li>Bobadilla, J. (2020). <em>Machine Learning y Deep Learning</em>. RAMA. (Alfacloud)</li>
+<li>Stewart, B. (2024). <em>Architecting IoT Solutions on Azure</em>. O'Reilly.</li>
+<li>Arduino. (2018). <em>Guía básica de Arduino</em>.</li>
+<li>Domínguez, T. (2020). <em>Desarrollo de aplicaciones IoT en la nube para Arduino y ESP8266</em>. Marcombo. (AlfaCloud)</li>
+</ul>
+<h3 id="enlaces-de-internet">Enlaces de internet</h3>
+<ul>
+<li><a href="https://programarfacil.com/esp8266/programar-esp32-ide-arduino/">https://programarfacil.com/esp8266/programar-esp32-ide-arduino/</a></li>
+<li><a href="https://www.arduino.cc/">https://www.arduino.cc/</a></li>
+<li><a href="https://roboticoss.com/product-category/proyectos-gratis/">https://roboticoss.com/product-category/proyectos-gratis/</a></li>
+<li><a href="https://randomnerdtutorials.com/projects-esp32/">https://randomnerdtutorials.com/projects-esp32/</a></li>
+<li><a href="https://www.luisllamas.es/guia-de-programacion-del-esp32-en-entorno-arduino/">https://www.luisllamas.es/guia-de-programacion-del-esp32-en-entorno-arduino/</a></li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.instant", "navigation.tracking", "navigation.top", "content.code.copy"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
