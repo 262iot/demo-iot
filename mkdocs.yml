@@ -1,0 +1,20 @@
+site_name: Demo IoT - Electivo I Conectividad de las Cosas
+site_url: https://262iot.github.io/demo-iot/
+docs_dir: docs
+
+nav:
+  - Inicio: index.md
+  - Sílabos:
+      - Sílabo Electivo I (IoT) 2026-1: silabo_iot_2026_1.md
+      - Sílabo Electivo I (IoT) 2026-2: silabo_iot_2026_2.md
+
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - content.code.copy
+
+plugins:
+  - search
