@@ -12,11 +12,11 @@ Al finalizar el Proyecto Sello, el estudiante demuestra que puede diseñar, impl
 
 | Código | Competencia | Relación con el proyecto |
 |---|---|---|
-| CE023 | Programación | Evidencia la construcción de un sistema distribuido escalable basado en servicios interoperables (CE0234): dispositivos, protocolos de comunicación y servicios en la nube integrados en un mismo sistema IoT. |
-| CE022 | Ingeniería de la Información | Evidencia la ingesta, persistencia y procesamiento de datos de sensores, incluyendo análisis, machine learning o visión por computadora según la invención. |
-| CE024 | Calidad de Software | Evidencia la seguridad del dispositivo y la comunicación, la validación experimental del prototipo, la documentación técnica y la sustentación integral. |
+| CE041 | Problema analítico y preparación de datos | Evidencia el datalogger funcional, el dataset propio de sensores y la búsqueda de antecedentes técnicos exigida por el Programa Patenta. |
+| CE042 | Diseño de dataset y pipeline analítico | Evidencia la red de sensores y dispositivos, la ingesta hacia la nube y la visualización en plataforma web o móvil. |
+| CE045 | Comunicación y uso del modelo | Evidencia el análisis de datos con inteligencia artificial, la gestión inteligente de dispositivos y la comunicación técnica mediante el documento de patente. |
 
-Fuente oficial de los códigos: [Transcripción de evidencias por competencia — Ingeniería de Software](https://upeuoficial.github.io/planb/transcripcion/#c-area-de-ingenieria-de-software).
+Fuente oficial de los códigos: [Línea de Ciencia de Datos e IA — Competencias y evidencias (CE04)](https://upeuoficial.github.io/planb/lineas/cd-ia/).
 
 ```text
 Problema técnico -> Prototipo IoT -> Comunicación -> Nube -> Seguridad -> Inteligencia de datos -> Documento de patente -> Sustentación
@@ -108,7 +108,7 @@ Ejemplo base para IoT:
 ```text
 campus-juliaca
 semestre-2026-2
-linea-software
+linea-cdia
 tipo-ps
 iot
 seccion-g1
@@ -197,18 +197,18 @@ La presentación puede organizarse con una secuencia breve de apoyo visual. El v
 
 | Orden | Slide o momento | Propósito | Competencia evidenciada |
 |---:|---|---|---|
-| 1 | Título del proyecto y equipo | Identificar el proyecto, integrantes y la invención IoT elegida. | CE024 |
-| 2 | Video pitch o introducción ejecutiva | Presentar problema técnico, solución, valor y participación del equipo. | CE024 |
-| 3 | 1. Problema y espacio de novedad | Explicar el problema técnico y el estado de la técnica revisado. | CE023 |
-| 4 | Arquitectura IoT en capas | Mostrar percepción, red, procesamiento y aplicación del sistema. | CE023 |
-| 5 | Sensores, actuadores y comunicación | Explicar el hardware, los protocolos y la tecnología inalámbrica seleccionada. | CE023 |
-| 6 | Datos y nube | Mostrar ingesta, persistencia y visualización de los datos de sensores. | CE022 |
-| 7 | Seguridad | Evidenciar autenticación, cifrado y gestión de riesgos del dispositivo. | CE024 |
-| 8 | Inteligencia de datos | Explicar el análisis, machine learning o visión por computadora aplicado. | CE022 + CE023 |
-| 9 | Demo end-to-end del prototipo | Ejecutar el flujo completo del sistema IoT. | CE023 + CE024 |
-| 10 | 4. Aporte individual | Indicar qué hizo cada integrante. | CE024 |
-| 11 | 5. Repositorio y estándares | Mostrar repositorio, topics, estructura, documentación publicada en MkDocs o equivalente, y el documento técnico de patente. | CE024 |
-| 12 | Limitaciones y mejoras | Reconocer límites del prototipo y mejoras posibles. | CE024 |
+| 1 | Título del proyecto y equipo | Identificar el proyecto, integrantes y la invención IoT elegida. | CE045 |
+| 2 | Video pitch o introducción ejecutiva | Presentar problema técnico, solución, valor y participación del equipo. | CE045 |
+| 3 | 1. Problema y espacio de novedad | Explicar el problema técnico y el estado de la técnica revisado. | CE041 |
+| 4 | Arquitectura IoT en capas | Mostrar percepción, red, procesamiento y aplicación del sistema. | CE042 |
+| 5 | Sensores, actuadores y comunicación | Explicar el hardware, los protocolos y la tecnología inalámbrica seleccionada. | CE042 |
+| 6 | Datos y nube | Mostrar ingesta, persistencia y visualización de los datos de sensores. | CE042 |
+| 7 | Seguridad | Evidenciar autenticación, cifrado y gestión de riesgos del dispositivo. | CE042 |
+| 8 | Inteligencia de datos | Explicar el análisis, machine learning o visión por computadora aplicado. | CE045 |
+| 9 | Demo end-to-end del prototipo | Ejecutar el flujo completo del sistema IoT. | CE045 |
+| 10 | 4. Aporte individual | Indicar qué hizo cada integrante. | CE045 |
+| 11 | 5. Repositorio y estándares | Mostrar repositorio, topics, estructura, documentación publicada en MkDocs o equivalente, y el documento técnico de patente. | CE045 |
+| 12 | Limitaciones y mejoras | Reconocer límites del prototipo y mejoras posibles. | CE045 |
 
 ## Anexo. Plantilla mínima de documentación MkDocs o equivalente
 
@@ -237,7 +237,7 @@ El informe debe documentar el producto de manera breve, verificable y alineada a
 |---|---|---|
 | Portada | Nombre del proyecto, curso, sección, integrantes, docente y semestre. | Datos completos del equipo. |
 | Resumen del proyecto | Problema técnico, solución IoT y valor de la invención. | Síntesis de 8 a 12 líneas. |
-| Competencia y alcance | Competencia/capacidad del proyecto y competencias relacionadas. | CE023, CE022 y CE024 vinculadas al producto. |
+| Competencia y alcance | Competencia/capacidad del proyecto y competencias relacionadas. | CE041, CE042 y CE045 vinculadas al producto. |
 | Problema técnico y estado de la técnica | Problema, espacio de novedad y antecedentes en bases de patentes. | Ficha de problema técnico y tabla comparativa de antecedentes. |
 | Arquitectura IoT | Capas de percepción, red, procesamiento y aplicación. | Diagrama de arquitectura y componentes. |
 | Implementación del prototipo | Sensores, actuadores, protocolos de comunicación y seguridad. | Código, configuración y evidencia física. |
