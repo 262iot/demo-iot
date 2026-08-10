@@ -1,5 +1,7 @@
-site_name: Demo IoT - Electivo I Conectividad de las Cosas
+site_name: Electivo I - Conectividad de las Cosas
 site_url: https://262iot.github.io/demo-iot/
+repo_url: https://github.com/262iot/demo-iot
+repo_name: 262iot/demo-iot
 docs_dir: docs
 
 nav:
@@ -9,6 +11,8 @@ nav:
   - Silabos:
       - Silabo 2026-1: silabo_iot_2026_1.md
       - Silabo 2026-2: silabo_iot_2026_2.md
+  - 1. Fundamentos de Internet de las Cosas:
+      - "S1 - Introducción a IoT y Contextualización": sesiones/S01_Introduccion_IoT_Programa_Patenta.md
 
 theme:
   name: material
